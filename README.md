@@ -16,11 +16,11 @@ Projeto vinculado ao site [sorteanalisada.com.br](https://sorteanalisada.com.br)
 
 | Arquivo | Descrição |
 |---|---|
-| `mega_sena.txt` | Base histórica dos concursos da Mega-Sena separada por tabulação (`Concurso` e `Bola1` a `Bola6`). Utlizar junto com o arquivo: analise_mega_sena_machine_learning.ipynb |
+| `mega_sena.txt` | Base histórica dos concursos da Mega-Sena separada por tabulação (`Concurso` e `Bola1` a `Bola6`). Arquivo com 3092 concursos. Utilizar junto com o arquivo: analise_mega_sena_machine_learning.ipynb |
 | `analise_mega_sena_com_filtros.ipynb` | Notebook Jupyter que gera combinações aleatórias filtradas por faixas históricas por posição, quantidade de primos, soma total e sequência consecutiva. |
 | `analise_mega_sena_machine_learning.ipynb` | Notebook experimental combinando regressão multi-saída (`RandomForestRegressor`, `GradientBoostingRegressor` e `MLPRegressor` com otimização bayesiana via `BayesSearchCV`) e simulação de Monte Carlo. |
-| `fechamento.ipynb` | Implementação otimizada com *bitmasks* e algoritmo guloso (*greedy set cover*) para geração de matrizes de fechamento lotérico (ex.: garantia de quadra). |
-| `gerar_combinacoes_mega_sena.ipynb` | Notebook interativo utilizando `itertools.combinations` para gerar e salvar combinações a partir de um conjunto de dezenas informado pelo usuário. É possivel gerar todas as combinações da Mega-Sena, caso deseje (50.063.860). |
+| `fechamento.ipynb` | Implementação otimizada com *bitmasks* e algoritmo guloso (*greedy set cover*) para geração de matrizes de fechamento lotérico (ex.: garantia de quadra). ("recomendado até ~20 dezenas") |
+| `gerar_combinacoes_mega_sena.ipynb` | Notebook interativo utilizando `itertools.combinations` para gerar e salvar combinações a partir de um conjunto de dezenas informado pelo usuário. É possível gerar todas as combinações da Mega-Sena, caso deseje (50.063.860). Gerar 50 milhões de combinações pode levar alguns minutos. |
 
 > **Nota sobre o universo completo de combinações:** gerar todas as **50.063.860** combinações possíveis de 6 dezenas entre 60 resulta em um arquivo de texto com cerca de **900 MB**, ultrapassando o limite de 100 MB por arquivo do GitHub. Por isso, este repositório disponibiliza apenas o código gerador.
 
@@ -47,11 +47,11 @@ Projeto vinculado ao site [sorteanalisada.com.br](https://sorteanalisada.com.br)
    ```bash
    pip install numpy pandas scipy scikit-learn scikit-optimize matplotlib seaborn joblib jupyter
    ```
-
+    # !pip install scikit-optimize necessário apenas no Colab/Jupyter.
+    
 4. **Execute os scripts ou abra os notebooks:**
    ```bash
-   analise_mega_sena_machine_learning.ipynb
-   python fechamento.ipynb
+   
    jupyter notebook
    ```
 

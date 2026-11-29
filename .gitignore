@@ -27,3 +27,7 @@ mega_sena_combinacoes.txt
 .DS_Store
 Thumbs.db
 desktop.ini
+
+mega_sena_combinacoes.txt
+combinacoes.txt
+*.pkl
